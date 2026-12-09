@@ -71,7 +71,7 @@ https://service.geonet.org.nz/fdsnws/dataselect/1/query?network=NZ&sta=????&chan
 https://service.geonet.org.nz/fdsnws/dataselect/1/query?network=NZ&sta=I*&starttime=2018-05-15T23:45:00&endtime=2018-05-15T23:45:10
 
 #all the W stations (TODO: reenable this after Fastly configuration changed)
-https://service.geonet.org.nz/fdsnws/dataselect/1/query?network=NZ&sta=W*&starttime=2018-05-15T23:45:00&endtime=2018-05-15T23:45:10
+https://service.geonet.org.nz/fdsnws/dataselect/1/query?network=NZ&sta=W*&channel=??Z&starttime=2018-05-15T23:45:00&endtime=2018-05-15T23:45:10
 
 #all the I 3 letters stations
 https://service.geonet.org.nz/fdsnws/dataselect/1/query?network=NZ&sta=I??&starttime=2018-05-15T23:45:00&endtime=2018-05-15T23:45:10
